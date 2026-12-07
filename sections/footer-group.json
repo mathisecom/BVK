@@ -23,8 +23,8 @@
             "icon_background_type": "none",
             "icon_background": "",
             "icon_color": "",
-            "title": "Livraison Rapide",
-            "content": "<p>Nous expédions nos colis en 24h à 48h ouvrés.</p>"
+            "title": "Livraison suivie",
+            "content": "<p>Commande traitée sous 1 à 2 jours ouvrés, livrée en 7 à 15 jours ouvrés.</p>"
           }
         },
         "customer-support": {
@@ -37,7 +37,7 @@
             "icon_background": "",
             "icon_color": "",
             "title": "Service Client",
-            "content": "<p>Pour la moindre questions vous pouvez nous contacter.</p>"
+            "content": "<p>Pour la moindre question, contactez-nous par e-mail.</p>"
           }
         },
         "discount": {
@@ -96,7 +96,7 @@
           "type": "text",
           "settings": {
             "title": "Contactez-Nous",
-            "content": "<p><strong>E-MAIL : </strong>haircomany.fr@gmail.com</p><p><strong>Horaires : </strong>Du Lundi au Vendredi de 9h à 12h et de 14h à 18h / Samedi et Dimanche de 10h à 12h</p>",
+            "content": "<p><strong>E-MAIL : </strong>haircompany.fr@gmail.com</p><p><strong>Horaires : </strong>du lundi au vendredi de 9 h à 12 h et de 14 h à 18 h</p>",
             "enable_follow_on_shop": true
           }
         }
@@ -109,7 +109,7 @@
       "settings": {
         "show_social_media": true,
         "show_payment_icons": true,
-        "show_policy_links": false,
+        "show_policy_links": true,
         "show_country_selector": true,
         "show_country_flag": true,
         "show_country_name": true,

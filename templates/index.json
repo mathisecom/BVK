@@ -49,7 +49,8 @@
         "cycle_speed": 6,
         "background": "#f2f2f2",
         "background_gradient": "linear-gradient(60deg, rgba(60, 65, 68, 1), rgba(23, 29, 33, 1) 98%)"
-      }
+      },
+      "disabled": true
     },
     "ss_scrolling_logo_cloud_5_D6y36D": {
       "type": "ss-scrolling-logo-cloud-5",
@@ -125,7 +126,8 @@
         "border_thickness": 0,
         "section_radius": 0,
         "lazy": true
-      }
+      },
+      "disabled": true
     },
     "featured_product_Eqa78H": {
       "type": "featured-product",
@@ -133,13 +135,7 @@
         "liquid_zV3yyT": {
           "type": "liquid",
           "settings": {
-            "liquid": "<div class=\"main-product__block main-product__block-custom_liquid\">\n  <div class=\"m-product-text\">\n    <style>\n      .badges-container {\n        display: flex;\n        gap: 6px;\n        align-items: center;\n      }\n\n      .badge {\n        display: inline-block;\n        padding: 4px 10px;\n        font-size: 12px;\n        font-weight: bold;\n        color: white;\n        background: #000000; /* Couleur noire */\n        border-radius: 15px;\n        text-transform: uppercase;\n        white-space: nowrap;\n      }\n    </style>\n\n    <div class=\"badges-container\">\n      <div class=\"badge\">Best Seller</div>\n    </div>\n  </div>\n</div>"
-          }
-        },
-        "liquid_BchqCW": {
-          "type": "liquid",
-          "settings": {
-            "liquid": "<div class=\"main-product__block main-product__block-custom_liquid\">\n          <div class=\"m-product-text\">\n            <div class=\"main-product__block main-product__block-custom_liquid\">\n          <div class=\"m-product-text\">\n            <div class=\"main-product__block main-product__block-custom_liquid\">\n  <div class=\"m-product-text\">\n    <div class=\"product-info__liquid\">\n      <a class=\"image-size\" style=\"display: flex; align-items: center; gap: 8px;\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0776/3751/7627/files/avis.png?v=1687213619\" alt=\"Étoiles\" width=\"63\" height=\"13\">\n        <span class=\"text-size\">Noté <b>4.8/5</b> sur la base de 3,380 avis</span>\n      </a>\n    </div>\n  </div>\n</div>\n          </div>\n        \n</div>\n          </div>\n        \n</div>"
+            "liquid": "<div class=\"main-product__block main-product__block-custom_liquid\">\n  <div class=\"m-product-text\">\n    <style>\n      .badges-container {\n        display: flex;\n        gap: 6px;\n        align-items: center;\n      }\n\n      .badge {\n        display: inline-block;\n        padding: 4px 10px;\n        font-size: 12px;\n        font-weight: bold;\n        color: white;\n        background: #000000; /* Couleur noire */\n        border-radius: 15px;\n        text-transform: uppercase;\n        white-space: nowrap;\n      }\n    </style>\n\n    <div class=\"badges-container\">\n      <div class=\"badge\">Testé en salon</div>\n    </div>\n  </div>\n</div>"
           }
         },
         "title_TzaYjP": {
@@ -157,7 +153,7 @@
         "liquid_XgPyyU": {
           "type": "liquid",
           "settings": {
-            "liquid": "<div class=\"main-product__block main-product__block-custom_liquid\">\n    <div class=\"m-product-text\">\n        <div id=\"productBullets\" style=\"display: flex; flex-wrap: wrap;\">\n            \n            <div class=\"productBulletsItem\" style=\"display: flex; align-items: center; margin-right: 15px;\">\n                <img class=\"productBulletsItemCheck\" src=\"//respire.com/cdn/shop/t/14/assets/icon-checkmark-gray.svg?v=81000485933193867521739833530\" alt=\"checkmark\" style=\"margin-right: 8px; filter: invert(0%);\">\n                <div class=\"productBulletsItemText body\">Séchage rapide et efficace</div>\n            </div>\n            \n            <div class=\"productBulletsItem\" style=\"display: flex; align-items: center; margin-right: 15px;\">\n                <img class=\"productBulletsItemCheck\" src=\"//respire.com/cdn/shop/t/14/assets/icon-checkmark-gray.svg?v=81000485933193867521739833530\" alt=\"checkmark\" style=\"margin-right: 8px; filter: invert(0%);\">\n                <div class=\"productBulletsItemText body\">Cheveux brillants et sans frisottis</div>\n            </div>\n            \n            <div class=\"productBulletsItem\" style=\"display: flex; align-items: center; margin-right: 15px;\">\n                <img class=\"productBulletsItemCheck\" src=\"//respire.com/cdn/shop/t/14/assets/icon-checkmark-gray.svg?v=81000485933193867521739833530\" alt=\"checkmark\" style=\"margin-right: 8px; filter: invert(0%);\">\n                <div class=\"productBulletsItemText body\">Format léger et Pratique</div>\n            </div>\n            \n            <div class=\"productBulletsItem\" style=\"display: flex; align-items: center;\">\n                <img class=\"productBulletsItemCheck\" src=\"//respire.com/cdn/shop/t/14/assets/icon-checkmark-gray.svg?v=81000485933193867521739833530\" alt=\"checkmark\" style=\"margin-right: 8px; filter: invert(0%);\">\n                <div class=\"productBulletsItemText body\">Brushing précis et boucles parfaites</div>\n            </div>\n            \n        </div>\n    </div>\n</div>"
+            "liquid": "<div class=\"main-product__block main-product__block-custom_liquid\">\n    <div class=\"m-product-text\">\n        <div id=\"productBullets\" style=\"display: flex; flex-wrap: wrap;\">\n            \n            <div class=\"productBulletsItem\" style=\"display: flex; align-items: center; margin-right: 15px;\">\n                <span aria-hidden=\"true\" style=\"margin-right:8px;\">✓</span>\n                <div class=\"productBulletsItemText body\">Séchage rapide et efficace</div>\n            </div>\n            \n            <div class=\"productBulletsItem\" style=\"display: flex; align-items: center; margin-right: 15px;\">\n                <span aria-hidden=\"true\" style=\"margin-right:8px;\">✓</span>\n                <div class=\"productBulletsItemText body\">Cheveux brillants et sans frisottis</div>\n            </div>\n            \n            <div class=\"productBulletsItem\" style=\"display: flex; align-items: center; margin-right: 15px;\">\n                <span aria-hidden=\"true\" style=\"margin-right:8px;\">✓</span>\n                <div class=\"productBulletsItemText body\">Format léger et Pratique</div>\n            </div>\n            \n            <div class=\"productBulletsItem\" style=\"display: flex; align-items: center;\">\n                <span aria-hidden=\"true\" style=\"margin-right:8px;\">✓</span>\n                <div class=\"productBulletsItemText body\">Brushing précis et boucles parfaites</div>\n            </div>\n            \n        </div>\n    </div>\n</div>"
           }
         },
         "rating_FTfexQ": {
@@ -182,12 +178,6 @@
           "type": "quantity_selector",
           "settings": {}
         },
-        "liquid_VGWaYh": {
-          "type": "liquid",
-          "settings": {
-            "liquid": "<div class=\"product-info__liquid\">\n            <div class=\"product__block product__block--custom_liquid\">\n  <style>\n    #limited-offer {\n      position: relative;\n      padding-left: 30px;\n      font-size: 13px;\n      font-weight: bold;\n    }\n\n    #limited-offer::before {\n      content: '';\n      position: absolute;\n      left: 0;\n      top: 50%;\n      transform: translateY(-50%);\n      width: 12px;\n      height: 12px;\n      border-radius: 50%;\n      background-color: #f4af29;\n      box-shadow: 0 0 10px #f4af29, 0 0 20px #f4af29;\n      animation: glowing 2.5s infinite;\n    }\n\n    @keyframes glowing {\n      0% { box-shadow: 0 0 5px #f4af29, 0 0 15px #f4af29; }\n      50% { box-shadow: 0 0 20px #f4af29, 0 0 35px #f4af29; }\n      100% { box-shadow: 0 0 5px #f4af29, 0 0 15px #f4af29; }\n    }\n  </style>\n\n  <div id=\"limited-offer\">Offre Limitée – Profitez-en maintenant</div>\n</div>\n          </div>"
-          }
-        },
         "buy_buttons_N3tQRD": {
           "type": "buy_buttons",
           "settings": {
@@ -202,7 +192,7 @@
         "liquid_KrHGKt": {
           "type": "liquid",
           "settings": {
-            "liquid": "<div class=\"product-info__liquid\">\n            <!-- VALORISE — Livraison dynamique (court, mobile, point animé) -->\n<div class=\"valo-delivery\" id=\"valoDelivery\" role=\"status\">\n  <style>\n    .valo-delivery{\n      display:flex; align-items:center; gap:6px;\n      justify-content:center;\n      font-size:12px; font-weight:500; color:#111;\n      background:transparent; padding:4px 0;\n      white-space:nowrap;\n    }\n    .valo-delivery .dot{\n      width:9px; height:9px; border-radius:9999px;\n      background:rgba(34,197,94,.25);\n      box-shadow:0 0 0 0 rgba(34,197,94,.35);\n      animation:valoPulse 1.6s infinite;\n      flex-shrink:0;\n    }\n    .valo-delivery b{\n      color:#242424; font-weight:600;\n    }\n    @keyframes valoPulse{\n      0%{box-shadow:0 0 0 0 rgba(34,197,94,.35);}\n      70%{box-shadow:0 0 0 6px rgba(34,197,94,0);}\n      100%{box-shadow:0 0 0 0 rgba(34,197,94,0);}\n    }\n    @media(max-width:420px){\n      .valo-delivery{font-size:11px; gap:5px; white-space:normal;}\n    }\n  </style>\n\n  <span class=\"dot\" aria-hidden=\"true\"></span>\n  <span id=\"valoDeliveryText\">En stock · Livraison express <b>mar 25 nov.</b> – <b>mer 26 nov.</b></span>\n\n  <script>\n    (function(){\n      const el = document.getElementById(\"valoDeliveryText\");\n      const today = new Date();\n\n      // ajoute des jours en sautant le dimanche\n      function addDaysSkipSunday(date, days){\n        const d = new Date(date);\n        let added = 0;\n        while(added < days){\n          d.setDate(d.getDate() + 1);\n          if (d.getDay() !== 0) added++; // 0 = dimanche\n        }\n        return d;\n      }\n\n      // expédition le lendemain\n      const ship = new Date(today);\n      ship.setDate(ship.getDate() + 1);\n      if (ship.getDay() === 0) ship.setDate(ship.getDate() + 1); // si dimanche → lundi\n\n      // fenêtre 48–72h ouvrées\n      const min = addDaysSkipSunday(ship, 2);\n      const max = addDaysSkipSunday(ship, 3);\n\n      const opt = { weekday: \"short\", day: \"numeric\", month: \"short\" };\n      const s1 = min.toLocaleDateString(\"fr-FR\", opt).replace(\".\", \"\");\n      const s2 = max.toLocaleDateString(\"fr-FR\", opt).replace(\".\", \"\");\n\n      // version courte pour mobile\n      el.innerHTML = `En stock · Livraison express <b>${s1}</b> – <b>${s2}</b>`;\n    })();\n  </script>\n</div>\n          </div>"
+            "liquid": "<div class=\"product-info__liquid\">\n  <p style=\"margin:0;font-size:14px;\">✓ Commande traitée sous 1 à 2 jours ouvrés · Livraison suivie à domicile en <b>7 à 15 jours ouvrés</b></p>\n</div>"
           }
         },
         "liquid_8qeCcE": {
@@ -217,7 +207,7 @@
             "icon": "none",
             "icon_width": 20,
             "title": "Informations sur la livraison",
-            "content": "<p>Nous vous livrons <span style=\"text-decoration:underline\">gratuitement</span> en <strong>5 à 7 jours ouvrés</strong> (du lundi au vendredi) via notre partenaire DHL à votre domicile.</p><p>Notre entrepôt se trouve en <span style=\"text-decoration:underline\">France</span>, vous ne risquez donc <strong>aucun frais de douane</strong> à la réception du colis.</p><p>Pas de mauvaise surprise !</p>",
+            "content": "<p>Votre commande est traitée sous <strong>1 à 2 jours ouvrés</strong>, puis expédiée depuis l'entrepôt de notre fournisseur. La livraison est <strong>suivie</strong> et s'effectue à domicile en <strong>7 à 15 jours ouvrés</strong> en moyenne.</p><p>Les taxes et droits de douane sont <strong>déjà réglés par nos soins</strong> : vous n'avez rien à payer à la réception du colis.</p><p>Les frais de livraison applicables sont indiqués avant le paiement. Détails dans notre politique d'expédition.</p>",
             "page": ""
           }
         },
@@ -227,7 +217,7 @@
             "icon": "none",
             "icon_width": 20,
             "title": "14 jours pour changer d'avis",
-            "content": "<p>Pour les commandes passées, vous disposez de 14 jours (à compter de la date de réception de l'article) pour changer d'avis.</p>",
+            "content": "<p>Vous disposez de <strong>14 jours</strong> à compter de la réception de votre commande pour exercer votre droit de rétractation, sans avoir à vous justifier. Conditions et formulaire dans nos CGV et notre politique de retour.</p><p>Le produit bénéficie de la garantie légale de conformité (2 ans) et de la garantie des vices cachés.</p>",
             "page": ""
           }
         },
@@ -237,21 +227,19 @@
             "icon": "none",
             "icon_width": 20,
             "title": "Caractéristiques",
-            "content": "<ul><li><strong>Puissance</strong> : 1200 W</li><li><strong>Vitesse du flux d'air</strong> : 23 m/s (mesurée à 2,5 cm de la sortie)</li><li><strong>Températures réglables</strong> : 60°C, 80°C, 100°C</li><li><strong>Mode air froid</strong> : activation instantanée par simple pression</li><li><strong>Débit d'air</strong> : 84 m³/h</li><li><strong>Vitesse moteur</strong> : 24 000 tr/min</li><li><strong>Type de moteur</strong> : BLDC (basse consommation, faible bruit)</li><li><strong>Affichage LED</strong> : indication claire et intuitive des réglages</li></ul>",
+            "content": "<ul><li><strong>Moteur</strong> : sans balais (brushless), jusqu'à 110 000 tr/min</li><li><strong>Technologie</strong> : ions négatifs, pour limiter l'électricité statique et les frisottis</li><li><strong>Réglages</strong> : 3 niveaux de température et 3 vitesses, mode air froid</li><li><strong>Écran</strong> : affichage de la température</li><li><strong>Accessoires</strong> : 5 embouts inclus (5 en 1)</li><li><strong>Poids</strong> : environ 530 g</li><li><strong>Câble</strong> : 2,5 m</li><li><strong>Alimentation</strong> : 220-240 V, prise européenne</li></ul>",
             "page": ""
           }
         }
       },
       "block_order": [
         "liquid_zV3yyT",
-        "liquid_BchqCW",
         "title_TzaYjP",
         "price_xjq6Qh",
         "liquid_XgPyyU",
         "rating_FTfexQ",
         "variant_picker_GjEbct",
         "quantity_selector_ikHmzi",
-        "liquid_VGWaYh",
         "buy_buttons_N3tQRD",
         "liquid_KrHGKt",
         "liquid_8qeCcE",
@@ -342,7 +330,7 @@
       ],
       "name": "SS - Scrolling images",
       "settings": {
-        "heading": "<p><strong>+3,000 CLIENTS SATISFAITS</strong></p>",
+        "heading": "<p><strong>LE RÉSULTAT D'UN BRUSHING DE SALON, À LA MAISON</strong></p>",
         "heading_custom": false,
         "heading_font": "josefin_sans_n4",
         "heading_size": 22,
@@ -408,7 +396,7 @@
             "icon_width": 120,
             "subheading": "",
             "title": "Le sèche-cheveux qui allie puissance et douceur",
-            "content": "<p>Léger, élégant et silencieux, le MagisHair® transforme votre routine coiffure. Profitez d’un séchage rapide et respectueux de vos cheveux, sans effort ni bruit.</p>",
+            "content": "<p>Léger, élégant et silencieux, le MagisHAIR transforme votre routine coiffure. Profitez d'un séchage rapide, sans effort.</p>",
             "link_text": "OBTENIR MAINTENANT",
             "link_url": "#shopify-section-template--25081525436745__featured_product_Eqa78H",
             "background": "#ffffff",
@@ -459,7 +447,7 @@
             "icon_background_type": "circle",
             "icon_background": "",
             "icon_color": "",
-            "title": "FLUX D’AIR 160KM/H",
+            "title": "MOTEUR 110 000 TR/MIN",
             "content": ""
           }
         },
@@ -487,7 +475,7 @@
             "icon_background_type": "circle",
             "icon_background": "",
             "icon_color": "",
-            "title": "SANS DOMMAGE THERMIQUE",
+            "title": "3 TEMPÉRATURES AU CHOIX",
             "content": ""
           }
         },
@@ -637,8 +625,8 @@
             "icon": "none",
             "icon_width": 120,
             "subheading": "",
-            "title": "Protégez vos cheveux de la chaleur",
-            "content": "<p>L’utilisation régulière de la chaleur fragilise vos cheveux et les rend cassants. Avec MagisHAIR, grâce à la technologie ionique avancée et à l’effet Coanda, vos cheveux sont protégés et choyés à chaque coiffage.</p>",
+            "title": "Maîtrisez la chaleur",
+            "content": "<p>Une chaleur trop forte fragilise les cheveux. Avec MagisHAIR, choisissez parmi 3 températures, affichées à l'écran, et profitez de la technologie à ions négatifs pour un coiffage plus doux et des cheveux plus brillants.</p>",
             "link_text": "OBTENIR MAINTENANT",
             "link_url": "#shopify-section-template--25081525436745__featured_product_Eqa78H",
             "background": "#121212",
@@ -724,7 +712,7 @@
       ],
       "name": "SS - Scrolling images",
       "settings": {
-        "heading": "<p><strong>+3,000 CLIENTS SATISFAITS</strong></p>",
+        "heading": "<p><strong>TESTÉ ET APPROUVÉ PAR DES COIFFEURS</strong></p>",
         "heading_custom": false,
         "heading_font": "josefin_sans_n4",
         "heading_size": 22,
@@ -857,7 +845,8 @@
         "heading_gradient": "",
         "testimonial_card_background": "",
         "testimonial_card_text_color": ""
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
